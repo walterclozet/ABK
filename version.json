@@ -1,36 +1,36 @@
 {
   "stable": {
     "normal": {
-      "versionName": "1.2.5",
-      "versionCode": 10025,
-      "downloadUrl": "https://github.com/xingguangcuican6666/ABK/releases/download/app_v1.2.5/abk-app-abk-apks.zip"
+      "versionName": "1.2.9",
+      "versionCode": 10029,
+      "downloadUrl": "https://github.com/xingguangcuican6666/ABK/releases/download/app_v1.2.9/abk-app-abk-apks.zip"
     },
     "dev": {
-      "versionName": "1.2.5-dev",
-      "versionCode": 10025,
-      "downloadUrl": "https://github.com/xingguangcuican6666/ABK/releases/download/app_v1.2.5/abk-app-dev-abk-apks.zip"
+      "versionName": "1.2.9-dev",
+      "versionCode": 10029,
+      "downloadUrl": "https://github.com/xingguangcuican6666/ABK/releases/download/app_v1.2.9/abk-app-dev-abk-apks.zip"
     }
   },
   "unstable": {
     "normal": {
-      "versionName": "1.2.5",
-      "versionCode": 10025,
+      "versionName": "1.2.9",
+      "versionCode": 10029,
       "downloadUrl": "https://nightly.link/xingguangcuican6666/ABK/workflows/build-abk-app/dev/abk-apks.zip",
-      "publishedAt": "2026-07-12T13:52:46Z",
-      "buildTimestampEpochMillis": 1783864366000,
+      "publishedAt": "2026-11-04T08:14:27Z",
+      "buildTimestampEpochMillis": 1793780067000,
       "sourceWorkflow": "Build ABK App",
-      "commitSha": "010716d3d61fc593ce0840e477af12e052ed9879",
-      "runId": 29195204426
+      "commitSha": "8e4f80230ed8bfcfbc2bc85a0de9500dc352a534",
+      "runId": 41797951435
     },
     "dev": {
-      "versionName": "1.2.5",
-      "versionCode": 10025,
+      "versionName": "1.2.9",
+      "versionCode": 10029,
       "downloadUrl": "https://nightly.link/xingguangcuican6666/ABK/workflows/build-abk-app-dev/dev/abk-apks.zip",
-      "publishedAt": "2026-07-12T13:52:46Z",
-      "buildTimestampEpochMillis": 1783864366000,
+      "publishedAt": "2026-11-04T08:14:26Z",
+      "buildTimestampEpochMillis": 1793780066000,
       "sourceWorkflow": "Build ABK App Dev",
-      "commitSha": "010716d3d61fc593ce0840e477af12e052ed9879",
-      "runId": 29195204433
+      "commitSha": "8e4f80230ed8bfcfbc2bc85a0de9500dc352a534",
+      "runId": 41797951457
     }
   }
 }
